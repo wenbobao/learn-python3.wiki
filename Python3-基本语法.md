@@ -15,3 +15,10 @@ name = input()
 ```
 print('hello, world')
 ```
+# 格式化
+```
+>>> 'Hello, %s' % 'world'
+'Hello, world'
+>>> 'Hi, %s, you have $%d.' % ('Michael', 1000000)
+'Hi, Michael, you have $1000000.'
+```
